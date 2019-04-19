@@ -82,5 +82,5 @@ Results
 
 Conclusion
 
-![](http://latex.codecogs.com/gif.latex?\\frac{1}{1+sin(x)})
+![](http://latex.codecogs.com/gif.latex?\frac { 1 } { 1 + \sin ( x ) })
 ![](http://latex.codecogs.com/gif.latex?h_t=(s_0,a_0,x_1,...,a_{t-1},x_t))
