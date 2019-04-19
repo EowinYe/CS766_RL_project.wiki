@@ -83,4 +83,4 @@ Results
 Conclusion
 
 ![](http://latex.codecogs.com/gif.latex?\\frac{1}{1+sin(x)})
-![](http://latex.codecogs.com/gif.latex?\\frac{J}{k^{(j)}})
+![](http://latex.codecogs.com/gif.latex?\\frac{\\theta}{k^{(j)}})
