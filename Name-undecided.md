@@ -6,7 +6,7 @@ Data (OpenAI GYM)
 
 Methods
 
-Experiments
+Experiments/Setting
 
 Results
 
