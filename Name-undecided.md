@@ -1,6 +1,6 @@
 Purpose  
 
-Introduction:
+**Introduction**:
 
 As Reinforcement Learning combined with deep neural networks making amazing achievements recently, we explore such applications in Computer Vision. Open AI Gym contains a bunch of Reinforcement Learning environments with a common interface, including some interesting Computer Vision scenarios, provides a simple way to explore these applications. 
 
@@ -9,10 +9,15 @@ Reinforcement Learning is a kind of goal-oriented algorithms, which can reward a
 Reinforcement learning in computer vision is a task that treats images as inputs and optimizes final game scores. Instead of using Q-table to find actions for each time step, we apply deep neural networks, where parameters are far less than Q-table, to map states (images) to values (value function) or map states to policy (policy function). In our project, we will analyze different methods in OpenAi Gym Atari, such as DQN, double DQN, policy gradient, actor-critic and so all. 
 
 
-Background:
+**Background**:
 
 
 Data (OpenAI GYM):
+Open AI Gym is a toolkit for Reinforcement Learning research, which contains a collection of RL environments with a common interface. Besides, it also provides researchers with a community through a website(gym.openai.com), where people can share results and compare different algorithms.
+
+Reinforcement learning algorithms are trying to maximize the total reward as an agent interacts with the environment. To achieve this goal, Gym breaks an agent’s experience into different episodes, randomly initializes agent’s state from a distribution and maximize the expectation of total reward per episode, thus achieving a higher level of performance in as few episodes as possible.
+
+There are multiple environments available in Gym, ranging from easy to hard and contains a lot of classic benchmarks. For example, the Atari Environment contains classic Atari games, 2D and 3D robots can control a robot in simulation, classic control and toy context includes a bunch of small-scale tasks from RL literature. By sharing a common interface Gym allows people to develop general RL algorithms. Among these environments, we can see there exists a lot of interesting applications of reinforcement learning in computer vision.
 
 
 **Methods:**
