@@ -17,7 +17,7 @@ Data (OpenAI GYM):
 
 **Methods:**
 
-Reinforcement Learning is a task which an agent interacts with an environment with a sequence of actions, observations and rewards. More specifically, an agent learns to optimize a policy ![](http://latex.codecogs.com/gif.latex?\\pi) thats maps a sequence of observation ![](http://latex.codecogs.com/gif.latex?h_t=(s_0,a_0,x_1,...,a_{t-1},x_t)) to next action ![](http://latex.codecogs.com/gif.latex?![](https://drive.google.com/open?id=1erEjozVKjUjws4TQsUWJYJevmlZiHTXf)a_t). These sequences is Markov decision process (MDP) that each sequence is a distinct state. Existing reinforcement learning methods can be categorized into value-based techniques, policy-based techniques and actor-critics. In this project, we will try these three approaches correspondingly.
+Reinforcement Learning is a task which an agent interacts with an environment with a sequence of actions, observations and rewards. More specifically, an agent learns to optimize a policy ![](http://latex.codecogs.com/gif.latex?\\pi) thats maps a sequence of observation ![](http://latex.codecogs.com/gif.latex?h_t=(s_0,a_0,x_1,...,a_{t-1},x_t)) to next action ![](http://latex.codecogs.com/gif.latex?a_t). These sequences is Markov decision process (MDP) that each sequence is a distinct state. Existing reinforcement learning methods can be categorized into value-based techniques, policy-based techniques and actor-critics. In this project, we will try these three approaches correspondingly.
 
 **Value-Based Methods:**
 
