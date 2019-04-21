@@ -23,22 +23,28 @@ Reinforcement Learning is a task which an agent interacts with an environment wi
 
 Q-Learning[2] and Deep Q-Learning[1] are basic concepts for reinforcement learning. They update Q-value (Q-table) for each action based on different states. Q-value is defined as this:
 
-![](https://drive.google.com/open?id=1erEjozVKjUjws4TQsUWJYJevmlZiHTXf)
+![](https://github.com/EowinYe/CS766_RL_project/blob/master/pic/1.png)
 
-Where $Q^*(s,a)$ is an action-value function whose input is a image (state) and output are rewards for each action.
+Where ![](http://latex.codecogs.com/gif.latex?Q^*(s,a)) is an action-value function whose input is a image (state) and output are rewards for each action.
 
-We use following equation to update $Q^*(s,a)$:
-\[\bigtriangledown \theta = E_{s, a}[(r + \gamma \max \limits_{a^{'}} {Q(s^{'},a^{'};\theta)} - Q(s,a;\theta)) \bigtriangledown Q(s,a;\theta)] \tag{2}\]
-The first term $r + \gamma \max \limits_{a^{'}} {Q(s^{'},a^{'};\theta)}$ is next Q-value and the second term $Q(s,a;\theta)$ is present Q-value. So this error means Q-value is expected to be convergent.
+We use following equation to update ![](http://latex.codecogs.com/gif.latex?Q^*(s,a)):
 
-[1] used a data-set D to store the agent's experiences, then sample minibatch transitions (like SGD) from D to update $\theta$.
+![](https://github.com/EowinYe/CS766_RL_project/blob/master/pic/2.png)
 
-As we can see from (2), the first term and the second term use the same parameters to calculate the error. We call the first term as Q-target and second term as Q-current. If we use the same parameters $\theta$ to estimate these two terms, there is a big correlation between errors and the parameters. To solve this problem we fix the parameters for Q-target as $\theta^-$, then the first term becomes:
-\[Q-target = r + \gamma \max \limits_{a^{'}} {Q(s^{'},a^{'};\theta^-)}  \tag{3}\] 
-Where we will update the $\theta^-$ after some time steps.
+The first term ![](http://latex.codecogs.com/gif.latex?r+\\gamma\\max\\limits_{a^{'}}{Q(s^{'},a^{'};\\theta)})is next Q-value and the second term ![](http://latex.codecogs.com/gif.latex?Q(s,a;\\theta)) is present Q-value. So this error means Q-value is expected to be convergent.
 
-Double DQN [3] handles the problem of the overestimation of Q-values. This problems is caused by (3). Since we use $\theta^-$ to chose action, this can lead to false positive. So we modify (3):
-\[Q-target = r + \gamma {Q(s^{'}, \mathop{argmax} \limits_{a} {Q(s,a;\theta)};\theta^-)}  \tag{4}\] 
+[1] used a data-set D to store the agent's experiences, then sample minibatch transitions (like SGD) from D to update ![](http://latex.codecogs.com/gif.latex?\\theta).
+
+As we can see from (2), the first term and the second term use the same parameters to calculate the error. We call the first term as Q-target and second term as Q-current. If we use the same parameters ![](http://latex.codecogs.com/gif.latex?\\theta) to estimate these two terms, there is a big correlation between errors and the parameters. To solve this problem we fix the parameters for Q-target as $\theta^-$, then the first term becomes:
+
+![](https://github.com/EowinYe/CS766_RL_project/blob/master/pic/3.png)
+
+Where we will update the ![](http://latex.codecogs.com/gif.latex?\\theta^-) after some time steps.
+
+Double DQN [3] handles the problem of the overestimation of Q-values. This problems is caused by (3). Since we use ![](http://latex.codecogs.com/gif.latex?\\theta^-) to chose action, this can lead to false positive. So we modify (3):
+
+![](https://github.com/EowinYe/CS766_RL_project/blob/master/pic/4.png)
+
 Where we use current Q-values to choose actions.
 
 **Policy-Based Methods**
