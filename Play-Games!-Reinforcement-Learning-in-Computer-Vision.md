@@ -1,4 +1,20 @@
-Purpose  
+**Motivation**:
+
+Traditional machine learning methods, especially supervised learning algorithms, have achieved significant results over the past decade in tasks like image classification and voice recognition. These algorithms typically have fixed input and output label associated with them. However, in order the achieve artificial general intelligence, we need to be able to automatically information from a more complicated environment like our real world, where there may not have a direct result associated with each movement and the input features may not be directly available. To simulate this real world situation, video game serves as a natural choice. We would like to use reinforcement learning to directly learning movements based on image of game and finally learn to play video games.
+
+***Demo:***
+
+Observation: a frame of this video game, (210, 160, 3) 3-d matrix containing all rgb pixels. 
+
+Reward: binary value(0/1), 1 for hitting the brick, and 0 otherwise.
+
+Action: left/right/up/down/don’t move
+
+Step: mapping action space above
+
+State: a set of frames
+
+![](https://github.com/EowinYe/CS766_RL_project/blob/master/video/stable_baselines/video4.gif?raw=true)
 
 **Introduction**:
 
@@ -22,7 +38,20 @@ There are multiple environments available in Gym, ranging from easy to hard and 
 
 **Methods:**
 
+***Input Data:***
+
+
+We take screenshot of video games and stack 4 continuous screenshot together so that the algorithm is able to learn additional information such as direction, velocity, acceleration and etc.
+
+![](https://github.com/EowinYe/CS766_RL_project/blob/master/pic/breakout.png?raw=true)
+
+***Algorithms:***
+
 Reinforcement Learning is a task which an agent interacts with an environment with a sequence of actions, observations and rewards. More specifically, an agent learns to optimize a policy ![](http://latex.codecogs.com/gif.latex?\\pi) thats maps a sequence of observation ![](http://latex.codecogs.com/gif.latex?h_t=(s_0,a_0,x_1,...,a_{t-1},x_t)) to next action ![](http://latex.codecogs.com/gif.latex?a_t). These sequences is Markov decision process (MDP) that each sequence is a distinct state. Existing reinforcement learning methods can be categorized into value-based techniques, policy-based techniques and actor-critics. In this project, we will try these three approaches correspondingly.
+
+![](https://github.com/EowinYe/CS766_RL_project/blob/master/pic/flow.png?raw=true)
+
+![](https://github.com/EowinYe/CS766_RL_project/blob/master/pic/flow2.png?raw=true)
 
 **Value-Based Methods:**
 
