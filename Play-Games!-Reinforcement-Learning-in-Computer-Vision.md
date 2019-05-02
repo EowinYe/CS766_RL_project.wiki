@@ -138,13 +138,43 @@ Algorithm:
 * Policy-Based: CNN + Softmax loss
 * Actor-Critic: PPO (Single-threaded), PPO(Multithreading by OpenAI Stable Baselines)
 
-Results
+**Results:**
 
-Conclusion
+Q-Learning suffer from substantial overestimations, which are usually not uniform.    
+Double Q-Learning can reduce the effect of overestimations, s.t. it can learn faster and achieves higher scores
 
-![](http://latex.codecogs.com/gif.latex?\frac { 1 } { 1 + \sin ( x ) })
-![](http://latex.codecogs.com/gif.latex?h_t=(s_0,a_0,x_1,...,a_{t-1},x_t))
+![](https://github.com/EowinYe/CS766_RL_project/blob/master/pic/qvalue.png?raw=true)
 
-![](http://latex.codecogs.com/gif.latex?h_t=(s_0,a_0,x_1,...,a_{t-1},x_t))
+Double Q-Learning has a similar performance as  Q-Learning. Policy Gradient fails to converge
 
-$h_t = (s_0, a_0, x_1, ..., a_{t-1}, x_t)$
+![](https://github.com/EowinYe/CS766_RL_project/blob/master/pic/result2.png?raw=true)
+
+Valued-based (DQN) (10 hours)
+
+![](https://github.com/EowinYe/CS766_RL_project/blob/master/video/DQN_Breakout-v0/video3.gif?raw=true)
+
+Value-based (DDQN) (10 hours)
+
+![](https://github.com/EowinYe/CS766_RL_project/blob/master/video/DDQN_Breakout-v0/video2.gif?raw=true)
+
+As we can see from above plots, Double Q-Learning achieves a slightly higher score than Q-Learning in “Breakout”.
+
+Actor-Critic (PPO) (5 hours)
+
+![](https://github.com/EowinYe/CS766_RL_project/blob/master/video/stable_baselines/video4.gif?raw=true)
+
+![](https://github.com/EowinYe/CS766_RL_project/blob/master/video/stable_baselines/video5.gif?raw=true)
+
+Actor-Critic surpasses previous methods, achieves a higher score in shorter learning session.
+
+**Discussion:**
+What we learn?    
+The concepts of reinforcement learning    
+The classical methods to solve reinforcement learning problems    
+The popular tools (OpenAI gym, Tensorflow, StableBaselines)    
+
+Future work
+Try more complicated environments    
+Try multi-agent algorithm in complex environments (like StarCraft    
+
+
