@@ -168,6 +168,7 @@ Actor-Critic (PPO) (5 hours)
 Actor-Critic surpasses previous methods, achieves a higher score in shorter learning session.
 
 **Discussion:**
+
 What we learn?    
 The concepts of reinforcement learning    
 The classical methods to solve reinforcement learning problems    
