@@ -184,5 +184,8 @@ Try multi-agent algorithm in complex environments (like StarCraft)
 The project proposal can be found here:     
 https://docs.google.com/document/d/18X_-fLBhoBd6K3pc8nhol-TBpo2BQ4cDDLyqfLSbRv8/edit?usp=sharing
 
+The project mid-term report can be found here:
+
+
 The presentation slides can be found here:
 https://docs.google.com/presentation/d/1UhDHl8loiOFGfPXGnoDkgCYG1QM8kK0uHrKC5p7FP0U/edit?usp=sharing
