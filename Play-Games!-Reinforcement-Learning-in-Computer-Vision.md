@@ -189,3 +189,6 @@ https://github.com/EowinYe/CS766_RL_project/blob/master/CS766_Midterm_Report.pdf
 
 The presentation slides can be found here:
 https://docs.google.com/presentation/d/1UhDHl8loiOFGfPXGnoDkgCYG1QM8kK0uHrKC5p7FP0U/edit?usp=sharing
+
+The project code can be found here:
+https://github.com/EowinYe/CS766_RL_project
