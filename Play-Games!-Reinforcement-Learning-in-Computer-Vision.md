@@ -1,3 +1,5 @@
+_Dongqiangzi Ye, Haozhen Wu, Jennifer Cao_
+
 **Motivation**:
 
 Traditional machine learning methods, especially supervised learning algorithms, have achieved significant results over the past decade in tasks like image classification and voice recognition. These algorithms typically have fixed input and output label associated with them. However, in order the achieve artificial general intelligence, we need to be able to automatically information from a more complicated environment like our real world, where there may not have a direct result associated with each movement and the input features may not be directly available. To simulate this real world situation, video game serves as a natural choice. We would like to use reinforcement learning to directly learning movements based on image of game and finally learn to play video games.
